@@ -1,3 +1,4 @@
+"""Write one sentence on whether agents or humans ship better apps by end of 2027."""
 import os
 
 ENTRY = 'By the end of 2027 agents will ship better everyday apps, because humans still debate the button color while the agent already shipped, tested, and apologized for it.'
